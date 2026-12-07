@@ -43,6 +43,8 @@ More on the way. Star or watch the org to catch new releases.
 **Latest issues**
 
 <!-- NEWSLETTER:START - this list is generated automatically from Beehiiv; don't edit by hand -->
+- **[The Web Scraping Insider #12: Same IPs Different Price, Agents Under Fire, Oxylabs in Court](https://thewebscrapinginsider.beehiiv.com/p/the-web-scraping-insider-12)** · Dec 7, 2026  
+  Our new research on residential proxy IP overlap, 73x more AI agent traffic, a key Reddit v. Oxylabs ruling, and three new AMAs.
 - **[The Web Scraping Insider #11: Poisoned SERPs, 6 AMAs, 5,000 Reddit Members](https://thewebscrapinginsider.beehiiv.com/p/the-web-scraping-insider-11)** · Oct 26, 2026  
   Poisoned Google results, six AMAs distilled into three takeaways, Reddit's RSS shutdown, and a 5.6 billion-video TikTok dataset.
 - **[The Web Scraping Insider #10: Proxy Shortlist, Google /goto, 3 AMAs](https://thewebscrapinginsider.beehiiv.com/p/the-web-scraping-insider-10)** · Sep 16, 2026  
@@ -51,8 +53,6 @@ More on the way. Star or watch the org to catch new releases.
   Proxy performance data, July’s biggest web scraping news, and CloakBrowser’s insights into browser fingerprints, bot detection, and stealth.
 - **[The Web Scraping Insider #8: Ethical Proxies Exposed, Residential Benchmarking, Custom Browsers War](https://thewebscrapinginsider.beehiiv.com/p/the-web-scraping-insider-8)** · Jun 29, 2026  
   Why "ethical" residential proxies often aren't, Proxy Tester now benchmarks residential pools, and the rise of custom browsers rebuilt from Chromium up.
-- **[The Web Scraping Insider #7: Proxy Tester Launch, Real-Device Browsers Rise, 8 Cloudflare Methods Ranked](https://thewebscrapinginsider.beehiiv.com/p/the-web-scraping-insider-7)** · May 21, 2026  
-  The free Proxy Tester launches, real-device browser networks emerge, a stealth browser benchmark, and 8 Cloudflare bypass methods tested: only 3 work.
 
 [Browse all issues →](https://thewebscrapinginsider.beehiiv.com/archive)
 <!-- NEWSLETTER:END -->
